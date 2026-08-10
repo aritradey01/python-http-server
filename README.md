@@ -71,6 +71,7 @@ This project was built to understand what happens underneath a modern web framew
                     ▼
                  Client
 ```
+![Python HTTP Web Server Architecture](docs/architecture.png)
 
 ## 📁 Project Structure
 
