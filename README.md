@@ -303,6 +303,26 @@ Response:
   "message": "User deleted"
 }
 ```
+## ⚡ Performance Benchmark
+
+The server was benchmarked using **100 sequential HTTP requests** to the `/` endpoint.
+
+| Metric | Result |
+|---|---:|
+| Total requests | 100 |
+| Successful requests | 100 |
+| Total time | 0.3234 seconds |
+| Average latency | 3.23 ms |
+| Requests per second | 309.18 |
+
+Benchmark command:
+
+```bash
+python benchmarks/benchmark.py
+```
+
+The benchmark is intended as a basic local performance measurement and will vary depending on the machine and environment.
+
 
 ## ❌ HTTP Error Handling
 
