@@ -485,19 +485,17 @@ This project helped build a practical understanding of:
 
 Possible future improvements include:
 
-* Thread pool instead of one thread per connection
-* Persistent HTTP connections
-* HTTP keep-alive
-* More complete HTTP/1.1 support
-* HTTPS/TLS
-* Cookie and session support
-* Authentication and authorization
-* Database persistence
-* More advanced routing
-* Middleware support
-* Request rate limiting
-* Better performance benchmarking
-* Asynchronous I/O using `asyncio`
+- HTTP keep-alive and persistent connections
+- Thread pool for improved connection management
+- Asynchronous I/O using `asyncio`
+- HTTPS/TLS support
+- Database persistence
+- Authentication and authorization
+- Middleware support
+- Request rate limiting
+- More advanced routing
+- Improved HTTP/1.1 compliance
+- Automated CI/CD with GitHub Actions
 
 ## 📌 Project Goal
 
