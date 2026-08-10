@@ -315,6 +315,57 @@ Example:
   "error": "User not found"
 }
 ```
+## 🔌 API Examples
+
+### Create a User
+
+```bash
+curl.exe -X POST "http://127.0.0.1:8080/users" ^
+-H "Content-Type: application/json" ^
+-d "{\"name\":\"Rishi\"}"
+
+Response:
+
+{
+  "id": 1,
+  "name": "Rishi"
+}
+
+Get All Users
+curl.exe "http://127.0.0.1:8080/users"
+
+Response:
+
+[
+  {
+    "id": 1,
+    "name": "Rishi"
+  }
+]
+
+Get a User
+curl.exe "http://127.0.0.1:8080/users/1"
+
+Update a User
+curl.exe -X PUT "http://127.0.0.1:8080/users/1" ^
+-H "Content-Type: application/json" ^
+-d "{\"name\":\"Aritra\"}"
+
+Response:
+
+{
+  "id": 1,
+  "name": "Aritra"
+}
+
+Delete a User
+curl.exe -X DELETE "http://127.0.0.1:8080/users/1"
+
+Response:
+
+{
+  "message": "User deleted"
+}
 
 ## 🧵 Multi-threading
 
