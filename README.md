@@ -133,9 +133,16 @@ Open the URL in your browser.
 
 ## 🧪 Running Tests
 
-The project includes an automated test suite.
+The project currently contains **16 automated tests** covering HTTP parsing, routing, REST APIs, CRUD operations, and error handling.
 
-Run:
+
+```text
+Ran 16 tests in 0.066s
+
+OK
+```
+
+Run the test suite with:
 
 ```bash
 python -m unittest discover -s tests -v
