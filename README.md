@@ -497,6 +497,12 @@ socket.socket(...)
 
 and builds the HTTP server functionality layer by layer.
 
+## 📸 Screenshots
+
+### Web Interface
+
+![Python Web Server Homepage](docs/homepage.png)
+
 ## 👨‍💻 Author
 
 **Aritra Dey**
